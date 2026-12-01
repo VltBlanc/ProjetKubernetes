@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: gateway
+spec:
+  type: ClusterIP #rend le service accesssible à l'intérieur du cluster
+  selector: #Il identifie les pods de la gateway 
+    app: gateway
+  ports:
+    - name: http
+      port: 3000
+      targetPort: 3000
