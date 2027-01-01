@@ -15,6 +15,3 @@ spec:
       containers:
         - name: front
           image: vltb/front:v1
-          env:
-            - name: GATEWAY_URL
-              value: "http://gateway:3000"
